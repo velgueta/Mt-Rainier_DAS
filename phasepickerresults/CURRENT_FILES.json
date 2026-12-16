@@ -27,7 +27,7 @@
   "gamma_five": {
     "path": "02_STATIONS/GaMMA_five_stations_266.csv",
     "rows": 266,
-    "note": "KAUT, LON, MILK, PARA, RER; accepted by study assumption."
+    "note": "KAUT, LON, MILD, PARA, RER; accepted by study assumption."
   },
   "gamma_all": {
     "path": "02_STATIONS/GaMMA_all_stations_1384.csv",
